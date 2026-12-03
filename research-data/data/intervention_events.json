@@ -1,0 +1,152 @@
+[
+  {
+    "episode": 8,
+    "frame": 106,
+    "timestamp": 3.5333333015441895,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 341,
+    "timestamp": 11.366666793823242,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 597,
+    "timestamp": 19.899999618530273,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 797,
+    "timestamp": 26.566667556762695,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 994,
+    "timestamp": 33.13333511352539,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 1140,
+    "timestamp": 38.0,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 1316,
+    "timestamp": 43.86666488647461,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 1351,
+    "timestamp": 45.03333282470703,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 1595,
+    "timestamp": 53.16666793823242,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 1776,
+    "timestamp": 59.20000076293945,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 2042,
+    "timestamp": 68.06666564941406,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 8,
+    "frame": 2327,
+    "timestamp": 77.56666564941406,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 98,
+    "timestamp": 3.2666666507720947,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 371,
+    "timestamp": 12.366666793823242,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 402,
+    "timestamp": 13.399999618530273,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 653,
+    "timestamp": 21.766666412353516,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 805,
+    "timestamp": 26.83333396911621,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 1081,
+    "timestamp": 36.03333282470703,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 1344,
+    "timestamp": 44.79999923706055,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 1526,
+    "timestamp": 50.86666488647461,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 1808,
+    "timestamp": 60.266666412353516,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 2016,
+    "timestamp": 67.19999694824219,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 2146,
+    "timestamp": 71.53333282470703,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 2178,
+    "timestamp": 72.5999984741211,
+    "event": "human_intervention_onset"
+  },
+  {
+    "episode": 9,
+    "frame": 2426,
+    "timestamp": 80.86666870117188,
+    "event": "human_intervention_onset"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "title": "Contact-Aware Predictive World Models for Early Human Intervention Forecasting in Robotic Manipulation",
+  "short_title": "Contact-Aware Predictive World Model",
+  "university": "North South University",
+  "course": "CSE 553 - Computer Vision",
+  "semester": "Fall 2026",
+  "instructor": "Dr. Md. Shaifur Rahman",
+  "dataset": {
+    "name": "AgiBotWorld2026",
+    "task_id": 12192,
+    "collection": "HG-DAgger",
+    "total_frames": 23658,
+    "total_episodes": 10,
+    "fps": 30,
+    "state_dimensions": 216,
+    "action_dimensions": 44,
+    "contact_dimensions": 38,
+    "wrench_dimensions": 24,
+    "joint_effort_dimensions": 14,
+    "vision_embedding_dimensions": 512,
+    "reduced_vision_dimensions": 64,
+    "multimodal_dimensions": 185,
+    "total_intervention_events": 111
+  },
+  "data_split": {
+    "train_episodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation_episodes": [
+      6,
+      7
+    ],
+    "test_episodes": [
+      8,
+      9
+    ],
+    "train_sequences": 1849,
+    "validation_sequences": 565,
+    "test_sequences": 576
+  },
+  "forecasting": {
+    "history_frames": 30,
+    "history_seconds": 1,
+    "prediction_horizon_seconds": 1,
+    "stride_frames": 3,
+    "future_horizons_seconds": [
+      0.2,
+      0.5,
+      1.0
+    ]
+  },
+  "experiments": {
+    "total_models": 10,
+    "best_auroc_model": "M2",
+    "best_test_auroc": 0.9146,
+    "best_test_f1": 0.8158,
+    "proposed_model": "M6"
+  },
+  "proposed_model_results": {
+    "auroc": 0.8449,
+    "auprc": 0.7907,
+    "accuracy": 0.6875,
+    "precision": 0.5469,
+    "recall": 0.9488,
+    "f1": 0.6939,
+    "false_positive_rate": 0.4681,
+    "eligible_events": 22,
+    "detected_events": 22,
+    "total_test_events": 25,
+    "mean_warning_lead_seconds": 0.9045,
+    "future_mse_reduction_percent": 33.6751,
+    "future_mse_reduction_horizon_seconds": 1.0
+  },
+  "demonstration": {
+    "type": "offline_replay",
+    "live_inference": false,
+    "test_episodes": [
+      8,
+      9
+    ],
+    "example_lead_time_seconds": 0.8666666666666667
+  },
+  "limitations": [
+    "Only ten episodes from one robotic task.",
+    "Only two held-out test episodes.",
+    "Single-seed experimental results.",
+    "High false-positive rate for the proposed model.",
+    "Risk scores are not calibrated probabilities.",
+    "Future prediction underperforms persistence at shorter horizons.",
+    "The predictive model is not action-conditioned.",
+    "Video alignment is based on frame indices.",
+    "Dashboard replays saved predictions rather than live inference."
+  ]
+}

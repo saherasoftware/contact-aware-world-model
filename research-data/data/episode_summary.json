@@ -1,0 +1,112 @@
+[
+  {
+    "episode": 0,
+    "frames": 2313,
+    "intervention_frames": 1057,
+    "intervention_events": 9,
+    "intervention_percent": 45.69822741028967,
+    "wrench_std": 2.1065655,
+    "effort_std": 6.766129,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 1,
+    "frames": 2210,
+    "intervention_frames": 1041,
+    "intervention_events": 10,
+    "intervention_percent": 47.10407239819004,
+    "wrench_std": 1.3160448,
+    "effort_std": 6.468052,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 2,
+    "frames": 2273,
+    "intervention_frames": 1039,
+    "intervention_events": 9,
+    "intervention_percent": 45.71051473823141,
+    "wrench_std": 2.4917078,
+    "effort_std": 6.549942,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 3,
+    "frames": 2391,
+    "intervention_frames": 1210,
+    "intervention_events": 9,
+    "intervention_percent": 50.6064408197407,
+    "wrench_std": 1.1613191,
+    "effort_std": 6.6945963,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 4,
+    "frames": 2232,
+    "intervention_frames": 1046,
+    "intervention_events": 10,
+    "intervention_percent": 46.86379928315412,
+    "wrench_std": 1.105789,
+    "effort_std": 6.5569105,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 5,
+    "frames": 2176,
+    "intervention_frames": 964,
+    "intervention_events": 11,
+    "intervention_percent": 44.30147058823529,
+    "wrench_std": 0.9723557,
+    "effort_std": 6.485291,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 6,
+    "frames": 2408,
+    "intervention_frames": 1164,
+    "intervention_events": 15,
+    "intervention_percent": 48.33887043189369,
+    "wrench_std": 1.7818583,
+    "effort_std": 6.535384,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 7,
+    "frames": 2582,
+    "intervention_frames": 1347,
+    "intervention_events": 13,
+    "intervention_percent": 52.16886134779241,
+    "wrench_std": 2.2299716,
+    "effort_std": 6.4733276,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 8,
+    "frames": 2493,
+    "intervention_frames": 1219,
+    "intervention_events": 12,
+    "intervention_percent": 48.896911351785,
+    "wrench_std": 2.8081508,
+    "effort_std": 6.4819775,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  },
+  {
+    "episode": 9,
+    "frames": 2580,
+    "intervention_frames": 1347,
+    "intervention_events": 13,
+    "intervention_percent": 52.2093023255814,
+    "wrench_std": 1.4039725,
+    "effort_std": 6.501363,
+    "wrench_active_dims": 24,
+    "effort_active_dims": 14
+  }
+]

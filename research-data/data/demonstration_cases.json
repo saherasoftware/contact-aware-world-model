@@ -1,0 +1,17 @@
+[
+  {
+    "Scenario": "Normal operation",
+    "Episode": 8,
+    "Timestamp": 0.96666664
+  },
+  {
+    "Scenario": "Early intervention warning",
+    "Episode": 8,
+    "Timestamp": 2.6666667
+  },
+  {
+    "Scenario": "Active human intervention",
+    "Episode": 8,
+    "Timestamp": 3.533333301544189
+  }
+]

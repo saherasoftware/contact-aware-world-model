@@ -1,0 +1,90 @@
+[
+  {
+    "id": "M0",
+    "name": "Kinematic Baseline",
+    "input_dimensions": 83,
+    "modalities": [
+      "kinematics"
+    ]
+  },
+  {
+    "id": "M1",
+    "name": "Contact Only",
+    "input_dimensions": 38,
+    "modalities": [
+      "contact"
+    ]
+  },
+  {
+    "id": "M2",
+    "name": "Contact-Aware",
+    "input_dimensions": 121,
+    "modalities": [
+      "kinematics",
+      "contact"
+    ]
+  },
+  {
+    "id": "M3",
+    "name": "Vision Only",
+    "input_dimensions": 64,
+    "modalities": [
+      "vision"
+    ]
+  },
+  {
+    "id": "M4",
+    "name": "Vision and Kinematics",
+    "input_dimensions": 147,
+    "modalities": [
+      "vision",
+      "kinematics"
+    ]
+  },
+  {
+    "id": "M5",
+    "name": "Full Multimodal",
+    "input_dimensions": 185,
+    "modalities": [
+      "vision",
+      "kinematics",
+      "contact"
+    ]
+  },
+  {
+    "id": "M6",
+    "name": "Predictive World Model",
+    "input_dimensions": 185,
+    "modalities": [
+      "vision",
+      "kinematics",
+      "contact"
+    ],
+    "hidden_dimensions": 64,
+    "parameters": 160812,
+    "future_loss_weight": 0.1,
+    "future_horizons_seconds": [
+      0.2,
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "id": "M7",
+    "name": "Without Future Loss",
+    "input_dimensions": 185,
+    "future_loss_weight": 0
+  },
+  {
+    "id": "M8",
+    "name": "Without Contact",
+    "input_dimensions": 147,
+    "future_loss_weight": 0.1
+  },
+  {
+    "id": "M9",
+    "name": "Reduced Future Loss",
+    "input_dimensions": 185,
+    "future_loss_weight": 0.01
+  }
+]

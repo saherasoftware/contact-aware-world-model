@@ -1,0 +1,34 @@
+[
+  {
+    "filename": "P3_model_comparison.png",
+    "url": "/assets/charts/P3_model_comparison.png"
+  },
+  {
+    "filename": "P3_training_curves.png",
+    "url": "/assets/charts/P3_training_curves.png"
+  },
+  {
+    "filename": "P4_world_model_training.png",
+    "url": "/assets/charts/P4_world_model_training.png"
+  },
+  {
+    "filename": "P5_ablation_comparison.png",
+    "url": "/assets/charts/P5_ablation_comparison.png"
+  },
+  {
+    "filename": "pre_intervention_visualization.png",
+    "url": "/assets/charts/pre_intervention_visualization.png"
+  },
+  {
+    "filename": "test_confusion_matrices.png",
+    "url": "/assets/charts/test_confusion_matrices.png"
+  },
+  {
+    "filename": "test_precision_recall_curves.png",
+    "url": "/assets/charts/test_precision_recall_curves.png"
+  },
+  {
+    "filename": "test_roc_curves.png",
+    "url": "/assets/charts/test_roc_curves.png"
+  }
+]

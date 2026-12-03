@@ -1,0 +1,62 @@
+[
+  {
+    "Model": "M0",
+    "False_warning_windows": 82,
+    "Negative_windows": 361,
+    "False_warning_percentage": 22.71468144044321
+  },
+  {
+    "Model": "M1",
+    "False_warning_windows": 72,
+    "Negative_windows": 361,
+    "False_warning_percentage": 19.94459833795014
+  },
+  {
+    "Model": "M2",
+    "False_warning_windows": 55,
+    "Negative_windows": 361,
+    "False_warning_percentage": 15.23545706371191
+  },
+  {
+    "Model": "M3",
+    "False_warning_windows": 156,
+    "Negative_windows": 361,
+    "False_warning_percentage": 43.21329639889197
+  },
+  {
+    "Model": "M4",
+    "False_warning_windows": 129,
+    "Negative_windows": 361,
+    "False_warning_percentage": 35.73407202216067
+  },
+  {
+    "Model": "M5",
+    "False_warning_windows": 129,
+    "Negative_windows": 361,
+    "False_warning_percentage": 35.73407202216067
+  },
+  {
+    "Model": "M6",
+    "False_warning_windows": 169,
+    "Negative_windows": 361,
+    "False_warning_percentage": 46.81440443213297
+  },
+  {
+    "Model": "M7",
+    "False_warning_windows": 46,
+    "Negative_windows": 361,
+    "False_warning_percentage": 12.742382271468143
+  },
+  {
+    "Model": "M8",
+    "False_warning_windows": 158,
+    "Negative_windows": 361,
+    "False_warning_percentage": 43.767313019390585
+  },
+  {
+    "Model": "M9",
+    "False_warning_windows": 53,
+    "Negative_windows": 361,
+    "False_warning_percentage": 14.681440443213296
+  }
+]

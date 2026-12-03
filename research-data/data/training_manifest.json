@@ -1,0 +1,52 @@
+[
+  {
+    "model": "M0",
+    "epochs": 20,
+    "url": "/data/training/M0_history.json"
+  },
+  {
+    "model": "M1",
+    "epochs": 20,
+    "url": "/data/training/M1_history.json"
+  },
+  {
+    "model": "M2",
+    "epochs": 20,
+    "url": "/data/training/M2_history.json"
+  },
+  {
+    "model": "M3",
+    "epochs": 20,
+    "url": "/data/training/M3_history.json"
+  },
+  {
+    "model": "M4",
+    "epochs": 20,
+    "url": "/data/training/M4_history.json"
+  },
+  {
+    "model": "M5",
+    "epochs": 20,
+    "url": "/data/training/M5_history.json"
+  },
+  {
+    "model": "M6",
+    "epochs": 9,
+    "url": "/data/training/M6_history.json"
+  },
+  {
+    "model": "M7",
+    "epochs": 6,
+    "url": "/data/training/M7_history.json"
+  },
+  {
+    "model": "M8",
+    "epochs": 10,
+    "url": "/data/training/M8_history.json"
+  },
+  {
+    "model": "M9",
+    "epochs": 6,
+    "url": "/data/training/M9_history.json"
+  }
+]

@@ -1,0 +1,12 @@
+{
+    "model": "M6",
+    "episode": 8,
+    "normal_frame": 29,
+    "warning_frame": 80,
+    "intervention_frame": 106,
+    "warning_score": 0.0018,
+    "decision_threshold": 0.001679,
+    "fps": 30,
+    "lead_time_frames": 26,
+    "lead_time_seconds": 0.8666666666666667
+}

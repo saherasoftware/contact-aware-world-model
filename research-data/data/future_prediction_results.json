@@ -1,0 +1,23 @@
+[
+  {
+    "Horizon_seconds": 0.2,
+    "Valid_targets": 532,
+    "World_model_MSE": 2.424190148375088,
+    "Persistence_MSE": 0.984612651337358,
+    "Improvement_percent": -146.207495412781
+  },
+  {
+    "Horizon_seconds": 0.5,
+    "Valid_targets": 466,
+    "World_model_MSE": 2.399390781386216,
+    "Persistence_MSE": 2.254852638735791,
+    "Improvement_percent": -6.410092622791577
+  },
+  {
+    "Horizon_seconds": 1.0,
+    "Valid_targets": 361,
+    "World_model_MSE": 2.429356699174791,
+    "Persistence_MSE": 3.662815189097397,
+    "Improvement_percent": 33.67514947502875
+  }
+]

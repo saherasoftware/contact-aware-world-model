@@ -1,0 +1,112 @@
+[
+  {
+    "Model": "M0",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.8636361,
+    "Median_lead_time_seconds": 0.9333334
+  },
+  {
+    "Model": "M1",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.89545417,
+    "Median_lead_time_seconds": 0.9666672
+  },
+  {
+    "Model": "M2",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.8227266,
+    "Median_lead_time_seconds": 0.9333334
+  },
+  {
+    "Model": "M3",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.94999963,
+    "Median_lead_time_seconds": 0.9833336
+  },
+  {
+    "Model": "M4",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.85454524,
+    "Median_lead_time_seconds": 0.9333334
+  },
+  {
+    "Model": "M5",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.8636356,
+    "Median_lead_time_seconds": 0.88333356
+  },
+  {
+    "Model": "M6",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.90454483,
+    "Median_lead_time_seconds": 0.9333334
+  },
+  {
+    "Model": "M7",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 21,
+    "Missed_eligible_events": 1,
+    "Event_recall": 0.954545454545455,
+    "All_event_recall": 0.84,
+    "Mean_lead_time_seconds": 0.56190467,
+    "Median_lead_time_seconds": 0.5
+  },
+  {
+    "Model": "M8",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 22,
+    "Missed_eligible_events": 0,
+    "Event_recall": 1.0,
+    "All_event_recall": 0.88,
+    "Mean_lead_time_seconds": 0.90454525,
+    "Median_lead_time_seconds": 0.9833336
+  },
+  {
+    "Model": "M9",
+    "Total_events": 25,
+    "Eligible_events": 22,
+    "Detected_events": 21,
+    "Missed_eligible_events": 1,
+    "Event_recall": 0.954545454545455,
+    "All_event_recall": 0.84,
+    "Mean_lead_time_seconds": 0.58571386,
+    "Median_lead_time_seconds": 0.5
+  }
+]

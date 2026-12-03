@@ -3,6 +3,4 @@ node_modules/
 .env*
 !.env.example
 .vercel/
-research-data/*
-!research-data/.gitkeep
 *.tsbuildinfo

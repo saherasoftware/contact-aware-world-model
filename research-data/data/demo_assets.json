@@ -1,0 +1,62 @@
+[
+  {
+    "scenario": 1,
+    "filename": "scenario_1_camera.png",
+    "url": "/assets/demo/scenario_1_camera.png"
+  },
+  {
+    "scenario": 1,
+    "filename": "scenario_1_contact.png",
+    "url": "/assets/demo/scenario_1_contact.png"
+  },
+  {
+    "scenario": 1,
+    "filename": "scenario_1_risk.png",
+    "url": "/assets/demo/scenario_1_risk.png"
+  },
+  {
+    "scenario": 1,
+    "filename": "scenario_1_status.md",
+    "url": "/assets/demo/scenario_1_status.md"
+  },
+  {
+    "scenario": 2,
+    "filename": "scenario_2_camera.png",
+    "url": "/assets/demo/scenario_2_camera.png"
+  },
+  {
+    "scenario": 2,
+    "filename": "scenario_2_contact.png",
+    "url": "/assets/demo/scenario_2_contact.png"
+  },
+  {
+    "scenario": 2,
+    "filename": "scenario_2_risk.png",
+    "url": "/assets/demo/scenario_2_risk.png"
+  },
+  {
+    "scenario": 2,
+    "filename": "scenario_2_status.md",
+    "url": "/assets/demo/scenario_2_status.md"
+  },
+  {
+    "scenario": 3,
+    "filename": "scenario_3_camera.png",
+    "url": "/assets/demo/scenario_3_camera.png"
+  },
+  {
+    "scenario": 3,
+    "filename": "scenario_3_contact.png",
+    "url": "/assets/demo/scenario_3_contact.png"
+  },
+  {
+    "scenario": 3,
+    "filename": "scenario_3_risk.png",
+    "url": "/assets/demo/scenario_3_risk.png"
+  },
+  {
+    "scenario": 3,
+    "filename": "scenario_3_status.md",
+    "url": "/assets/demo/scenario_3_status.md"
+  }
+]
