@@ -3,7 +3,7 @@
 
 ### Step 1: Select the dataset
 
-We selected the AgiBotWorld2026 HG-DAgger dataset from Hugging Face.
+I selected the AgiBotWorld2026 HG-DAgger dataset from Hugging Face.
 
 [View dataset on Hugging Face](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026)
 
@@ -12,7 +12,7 @@ The robotic task involves moving a coin toward the table edge, picking it up, ad
 
 ### Step 2: Download the dataset
 
-We used Google Colab and Google Drive to download, extract and store the selected dataset.
+I used Google Colab and Google Drive to download, extract and store the selected dataset.
 
 | Dataset property | Value |
 | --- | --- |
@@ -28,7 +28,7 @@ We used Google Colab and Google Drive to download, extract and store the selecte
 
 ### Step 3: Perform dataset auditing
 
-Before training, We checked the dataset for missing values, invalid sensor values, frame continuity, timestamp gaps, intervention labels and video availability.
+Before training, I checked the dataset for missing values, invalid sensor values, frame continuity, timestamp gaps, intervention labels and video availability.
 
 All ten episodes passed the reported frame continuity checks.
 
@@ -36,7 +36,7 @@ All ten episodes passed the reported frame continuity checks.
 
 ### Step 4: Identify the input features
 
-We divided the robot observations into three categories.
+I divided the robot observations into three categories.
 
 | Modality | Description | Dimensions |
 | --- | --- | ---: |
@@ -47,7 +47,7 @@ We divided the robot observations into three categories.
 
 ### Step 5: Generate intervention labels
 
-We created labels to identify whether a human intervention would occur within the next one second.
+I created labels to identify whether a human intervention would occur within the next one second.
 
 | Label | Meaning |
 | --- | --- |
@@ -55,11 +55,11 @@ We created labels to identify whether a human intervention would occur within th
 | 1 | Intervention onset within the next second |
 | −1 | Active intervention or insufficient future information |
 
-The −1 labels were excluded from supervised classification training.
+The −1 labels Ire excluded from supervised classification training.
 
 ### Step 6: Split the dataset
 
-We divided the data by complete episodes instead of randomly splitting individual frames. This reduces data leakage between training and testing.
+I divided the data by complete episodes instead of randomly splitting individual frames. This reduces data leakage betIen training and testing.
 
 | Dataset | Episodes | Frames | Eligible sequences |
 | --- | --- | --- | --- |
@@ -68,19 +68,19 @@ We divided the data by complete episodes instead of randomly splitting individua
 | Testing | 8–9 | 5,073 | 576 |
 | Total | 10 | 23,658 | 2,990 |
 
-We fitted the feature normalization and dimensionality reduction transformations using training data only.
+I fitted the feature normalization and dimensionality reduction transformations using training data only.
 
 ## Phase 3 — Computer vision implementation
 
 ### Step 7: Extract video frames
 
-We extracted the right-hand camera videos from all ten episodes.
+I extracted the right-hand camera videos from all ten episodes.
 
-The videos were converted into browser-compatible H.264 MP4 files while maintaining their original frame counts.
+The videos Ire converted into browser-compatible H.264 MP4 files while maintaining their original frame counts.
 
 ### Step 8: Extract visual features using ResNet-18
 
-We used a pretrained ResNet-18 convolutional neural network to extract visual information from the robot camera frames.
+I used a pretrained ResNet-18 convolutional neural network to extract visual information from the robot camera frames.
 
 ```mermaid
 flowchart LR
@@ -92,7 +92,7 @@ flowchart LR
 
 ### Step 9: Combine multimodal features
 
-We combined the visual features with robot kinematics and contact sensor features.
+I combined the visual features with robot kinematics and contact sensor features.
 $$
 64+83+38=185
 $$
@@ -106,7 +106,7 @@ This means the full multimodal model processes 30 time steps, each containing 18
 
 ### Step 10: Train ten different models
 
-We developed ten models to understand the contribution of each input modality and the predictive world model.
+I developed ten models to understand the contribution of each input modality and the predictive world model.
 
 | Model | Description | Input dimensions |
 | --- | --- | --- |
@@ -121,7 +121,7 @@ We developed ten models to understand the contribution of each input modality an
 | M8 | Without contact information | 147 |
 | M9 | Reduced future prediction loss | 185 |
 
-We used PyTorch and GRU neural networks to learn temporal relationships between consecutive robot observations.
+I used PyTorch and GRU neural networks to learn temporal relationships betIen consecutive robot observations.
 
 ### Step 11: Develop the proposed predictive world model
 
@@ -147,7 +147,7 @@ The predicted future features and current latent state are combined to estimate 
 
 ### Step 12: Define the loss function
 
-We used a combined classification and future prediction loss.
+I used a combined classification and future prediction loss.
 $$
 L_{\text{total}}=L_{\text{BCE}}+\lambda L_{\text{MSE}}
 $$
@@ -165,19 +165,19 @@ Where:
 | Hidden dimensions | 64 |
 | Optimizer | AdamW |
 | Learning rate | 0.001 |
-| Batch loss | Weighted BCE + future MSE |
+| Batch loss | Iighted BCE + future MSE |
 | Maximum epochs | 30 |
 | Early stopping patience | 5 |
 | Random seed | 42 |
 | Best validation epoch | 4 |
 
-The trained model checkpoints and training histories were saved to Google Drive.
+The trained model checkpoints and training histories Ire saved to Google Drive.
 
 ## Phase 5 — Model evaluation
 
 ### Step 14: Evaluate all ten models
 
-We evaluated the models on held-out Episodes 8 and 9 using AUROC, AUPRC, accuracy, precision, recall and F1 score.
+I evaluated the models on held-out Episodes 8 and 9 using AUROC, AUPRC, accuracy, precision, recall and F1 score.
 
 | Model | AUROC | Accuracy | F1 |
 | --- | --- | --- | --- |
@@ -205,11 +205,11 @@ The proposed M6 model achieved the following held-out results:
 | Mean warning lead time | 0.9045 s |
 | False-positive rate | 46.81% |
 
-There were 25 total intervention events in the test episodes, of which 22 satisfied the evaluation eligibility criteria.
+There Ire 25 total intervention events in the test episodes, of which 22 satisfied the evaluation eligibility criteria.
 
 ### Step 16: Evaluate future prediction performance
 
-We compared M6 with a persistence baseline, which assumes the current features remain unchanged in the future.
+I compared M6 with a persistence baseline, which assumes the current features remain unchanged in the future.
 
 | Prediction horizon | M6 MSE | Persistence MSE |
 | --- | --- | --- |
@@ -223,7 +223,7 @@ At the one-second horizon, our proposed model reduced prediction error by 33.68%
 
 ### Step 17: Create three demonstration scenarios
 
-We selected three recorded frames from Episode 8 to demonstrate how the intervention forecasting system works.
+I selected three recorded frames from Episode 8 to demonstrate how the intervention forecasting system works.
 
 | Scenario | Frame | Time | Saved risk score |
 | --- | ---: | ---: | ---: |
