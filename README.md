@@ -428,20 +428,3 @@ The research has several limitations that our teammates should understand.
 | Research notebook | [Google Colab](https://colab.research.google.com/drive/1LgKrP_2nId6q-Dt6L7HBOMCJiE_O0CRW) |
 | Dataset | [Hugging Face](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026) |
 
-## Team briefing
-
-First, I downloaded the AgiBotWorld2026 dataset and selected ten robotic manipulation episodes containing 23,658 frames.
-
-Then, I audited and preprocessed the dataset, extracted camera features using ResNet-18, and combined them with robot kinematics and contact sensor information.
-
-After that, We created intervention forecasting labels and divided the dataset into training, validation and testing episodes.
-
-We developed ten deep learning models using PyTorch and GRU neural networks. Our proposed predictive world model forecasts future robot observations and uses them to estimate human intervention risk.
-
-After training, We evaluated all ten models. M2 achieved the best AUROC of 91.46%, while our proposed M6 model achieved 94.88% recall and an average early-warning lead time of approximately 0.9 seconds for detected events.
-
-Finally, I exported the research results, uploaded the robot videos to CloudHike, developed a Next.js research dashboard, uploaded the source code to GitHub and deployed the application on Vercel.
-
-Our project demonstrates how artificial intelligence can anticipate human intervention during robotic manipulation using computer vision and contact-aware predictive modeling.
-
-> **Contribution note:** Confirm individual team member contributions before faculty submission. Results are reported from the project records; this document does not constitute an independent rerun.
