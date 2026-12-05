@@ -1,49 +1,7 @@
-# Contact-Aware Predictive World Models
 
-### Early Human Intervention Forecasting in Robotic Manipulation
+## Phase 1 — Dataset collection and analysis
 
-**North South University · CSE 553 — Computer Vision**
-
-[![Live demo](https://img.shields.io/badge/Live-Dashboard-2563eb)](https://cse553.vercel.app/) [![Framework](https://img.shields.io/badge/Research-PyTorch-ee4c2c)](https://pytorch.org/) [![Dataset](https://img.shields.io/badge/Dataset-AgiBotWorld2026-64748b)](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026)
-
-## Executive summary
-
-This academic research prototype investigates whether multimodal robot observations can forecast human intervention within one second. The implementation combines visual, kinematic and contact features, evaluates ten models, and presents saved predictions through a deployed research dashboard.
-
-| Dataset frames | Episodes | Models | Best test AUROC | M6 mean warning lead |
-| ---: | ---: | ---: | ---: | ---: |
-| 23,658 | 10 | 10 | 91.46% (M2) | 0.9045 s |
-
-> **Scope:** Offline research prototype; not a validated robotic safety system.
-
-## Implementation roadmap
-
-- [Phase 1 — Research problem identification](#phase-1--research-problem-identification)
-- [Phase 2 — Dataset collection and analysis](#phase-2--dataset-collection-and-analysis)
-- [Phase 3 — Data preprocessing](#phase-3--data-preprocessing)
-- [Phase 4 — Computer vision implementation](#phase-4--computer-vision-implementation)
-- [Phase 5 — Deep learning model development](#phase-5--deep-learning-model-development)
-- [Phase 6 — Model evaluation](#phase-6--model-evaluation)
-- [Phase 7 — Research demonstration](#phase-7--research-demonstration)
-- [Phase 8 — Full-stack application development](#phase-8--full-stack-application-development)
-- [Phase 9 — Challenges and solutions](#phase-9--challenges-and-solutions)
-- [Phase 10 — Final research findings](#phase-10--final-research-findings)
-
----
-
-## Phase 1 — Research problem identification
-
-### Step 1: Define the problem
-
-The main objective is to predict when a robot will require human intervention before the intervention occurs.
-
-Traditional robotic monitoring systems may react after a problem occurs. Our research investigates whether camera images, robot movements and contact sensor information can provide an earlier warning.
-
-Research question: Can a contact-aware predictive world model forecast human intervention within the next one second?
-
-## Phase 2 — Dataset collection and analysis
-
-### Step 2: Select the dataset
+### Step 1: Select the dataset
 
 We selected the AgiBotWorld2026 HG-DAgger dataset from Hugging Face.
 
@@ -52,7 +10,7 @@ We selected the AgiBotWorld2026 HG-DAgger dataset from Hugging Face.
 The selected robotic task ID is 12192.
 The robotic task involves moving a coin toward the table edge, picking it up, adjusting it using both arms and inserting it into a piggy bank.
 
-### Step 3: Download the dataset
+### Step 2: Download the dataset
 
 We used Google Colab and Google Drive to download, extract and store the selected dataset.
 
@@ -68,15 +26,15 @@ We used Google Colab and Google Drive to download, extract and store the selecte
 | Human intervention events | 111 |
 | Robotic task types | 1 |
 
-### Step 4: Perform dataset auditing
+### Step 3: Perform dataset auditing
 
 Before training, We checked the dataset for missing values, invalid sensor values, frame continuity, timestamp gaps, intervention labels and video availability.
 
 All ten episodes passed the reported frame continuity checks.
 
-## Phase 3 — Data preprocessing
+## Phase 2 — Data preprocessing
 
-### Step 5: Identify the input features
+### Step 4: Identify the input features
 
 We divided the robot observations into three categories.
 
@@ -87,7 +45,7 @@ We divided the robot observations into three categories.
 | Contact | 24 wrench and 14 joint effort dimensions | 38 |
 | **Total** | **Multimodal input** | **185** |
 
-### Step 6: Generate intervention labels
+### Step 5: Generate intervention labels
 
 We created labels to identify whether a human intervention would occur within the next one second.
 
@@ -99,7 +57,7 @@ We created labels to identify whether a human intervention would occur within th
 
 The −1 labels were excluded from supervised classification training.
 
-### Step 7: Split the dataset
+### Step 6: Split the dataset
 
 We divided the data by complete episodes instead of randomly splitting individual frames. This reduces data leakage between training and testing.
 
@@ -112,15 +70,15 @@ We divided the data by complete episodes instead of randomly splitting individua
 
 We fitted the feature normalization and dimensionality reduction transformations using training data only.
 
-## Phase 4 — Computer vision implementation
+## Phase 3 — Computer vision implementation
 
-### Step 8: Extract video frames
+### Step 7: Extract video frames
 
 We extracted the right-hand camera videos from all ten episodes.
 
 The videos were converted into browser-compatible H.264 MP4 files while maintaining their original frame counts.
 
-### Step 9: Extract visual features using ResNet-18
+### Step 8: Extract visual features using ResNet-18
 
 We used a pretrained ResNet-18 convolutional neural network to extract visual information from the robot camera frames.
 
@@ -132,7 +90,7 @@ flowchart LR
     D --> E[64 visual features]
 ```
 
-### Step 10: Combine multimodal features
+### Step 9: Combine multimodal features
 
 We combined the visual features with robot kinematics and contact sensor features.
 $$
@@ -144,9 +102,9 @@ $$
 $$
 This means the full multimodal model processes 30 time steps, each containing 185 features.
 
-## Phase 5 — Deep learning model development
+## Phase 4 — Deep learning model development
 
-### Step 11: Train ten different models
+### Step 10: Train ten different models
 
 We developed ten models to understand the contribution of each input modality and the predictive world model.
 
@@ -165,7 +123,7 @@ We developed ten models to understand the contribution of each input modality an
 
 We used PyTorch and GRU neural networks to learn temporal relationships between consecutive robot observations.
 
-### Step 12: Develop the proposed predictive world model
+### Step 11: Develop the proposed predictive world model
 
 M6 is the main research contribution.
 Proposed M6 architecture — 160,812 trainable parameters.
@@ -187,7 +145,7 @@ The model predicts future observational features at three time horizons:
 - 1.0 second
 The predicted future features and current latent state are combined to estimate intervention risk.
 
-### Step 13: Define the loss function
+### Step 12: Define the loss function
 
 We used a combined classification and future prediction loss.
 $$
@@ -199,7 +157,7 @@ Where:
 - Lambda controls the importance of future prediction.
 - The proposed M6 model uses lambda = 0.1.
 
-### Step 14: Train the models in Google Colab
+### Step 13: Train the models in Google Colab
 
 | Parameter | M6 configuration |
 | --- | --- |
@@ -215,9 +173,9 @@ Where:
 
 The trained model checkpoints and training histories were saved to Google Drive.
 
-## Phase 6 — Model evaluation
+## Phase 5 — Model evaluation
 
-### Step 15: Evaluate all ten models
+### Step 14: Evaluate all ten models
 
 We evaluated the models on held-out Episodes 8 and 9 using AUROC, AUPRC, accuracy, precision, recall and F1 score.
 
@@ -236,7 +194,7 @@ We evaluated the models on held-out Episodes 8 and 9 using AUROC, AUPRC, accurac
 
 M2 achieved the best overall classification performance. M6 is our proposed predictive world model, but it did not outperform M2 in classification.
 
-### Step 16: Evaluate early intervention forecasting
+### Step 15: Evaluate early intervention forecasting
 
 The proposed M6 model achieved the following held-out results:
 
@@ -249,7 +207,7 @@ The proposed M6 model achieved the following held-out results:
 
 There were 25 total intervention events in the test episodes, of which 22 satisfied the evaluation eligibility criteria.
 
-### Step 17: Evaluate future prediction performance
+### Step 16: Evaluate future prediction performance
 
 We compared M6 with a persistence baseline, which assumes the current features remain unchanged in the future.
 
@@ -261,9 +219,9 @@ We compared M6 with a persistence baseline, which assumes the current features r
 
 At the one-second horizon, our proposed model reduced prediction error by 33.68%. It did not improve prediction error at the shorter horizons.
 
-## Phase 7 — Research demonstration
+## Phase 6 — Research demonstration
 
-### Step 18: Create three demonstration scenarios
+### Step 17: Create three demonstration scenarios
 
 We selected three recorded frames from Episode 8 to demonstrate how the intervention forecasting system works.
 
@@ -283,148 +241,4 @@ $$
 =\boxed{0.867\text{ seconds}}
 $$
 This is a recorded example demonstrating the model's early-warning capability. The scores are not calibrated probabilities.
-
-## Phase 8 — Full-stack application development
-
-### Step 19: Export research results
-
-We converted the research results into JSON files so that they could be displayed in a web application.
-
-```text
-research-data/
-├── data/
-│   ├── project_summary.json
-│   ├── models.json
-│   ├── videos.json
-│   ├── test_results.json
-│   ├── validation_results.json
-│   ├── optimal_thresholds.json
-│   ├── predictions_episode_8.json
-│   ├── predictions_episode_9.json
-│   └── intervention_events.json
-└── assets/
-    ├── charts/
-    ├── demo/
-    └── report.pdf
-```
-
-### Step 20: Upload videos to CloudHike
-
-We uploaded all ten right-hand camera videos to CloudHike S3 Storage.
-
-| Storage property | Value |
-| --- | --- |
-| Provider | CloudHike Pro |
-| Storage type | S3 |
-| Total videos | 10 |
-| Total size | Approximately 116.58 MB |
-| Video format | MP4 |
-| Access method | Temporary signed URLs |
-| Video seeking | HTTP partial-content requests |
-
-All ten uploaded file sizes were verified against the local files.
-
-### Step 21: Develop the Next.js application
-
-We developed a complete research visualization platform using the following technologies.
-
-| Technology | Purpose |
-| --- | --- |
-| Next.js 16 | Full-stack web framework |
-| React | User interface |
-| TypeScript | Type-safe development |
-| Tailwind CSS | Application styling |
-| shadcn-style components | UI components |
-| Recharts | Interactive charts |
-| Lucide React | Icons |
-| CloudHike S3 | Video storage |
-| GitHub | Version control |
-| Vercel | Production hosting |
-
-### Step 22: Develop the research dashboard
-
-The application contains ten major sections.
-
-| Section | Function |
-| --- | --- |
-| Overview | Research summary and key results |
-| Dashboard | Robot video and synchronized saved predictions |
-| Episodes | All ten recorded robotic episodes |
-| Models | Model definitions and performance |
-| Dataset | Dataset audit and distribution |
-| Experiments | Validation and test results |
-| World model | Proposed model architecture |
-| Demo | Three intervention scenarios |
-| Report | Research report viewer |
-| Team | Research team information |
-
-### Step 23: Deploy the application
-
-We uploaded the source code to GitHub and deployed the application on Vercel.
-
-```mermaid
-flowchart LR
-    A[Colab research] --> B[JSON and charts]
-    B --> C[Next.js dashboard]
-    A --> D[CloudHike S3 videos]
-    D --> C
-    C --> E[GitHub]
-    E --> F[Vercel]
-```
-
-## Phase 9 — Challenges and solutions
-
-### Step 24: Solve implementation problems
-
-During development, I faced several technical challenges.
-
-| Problem | Solution |
-| --- | --- |
-| Google Colab GPU unavailable | Used CPU-compatible processing and training |
-| Large dataset | Selected a manageable HG-DAgger subset |
-| Contact information not directly labeled | Extracted wrench and effort features from robot state |
-| Large visual feature dimensions | Applied PCA from 512 to 64 dimensions |
-| Potential data leakage | Used episode-level splitting |
-| Video compatibility | Converted videos to H.264 |
-| Gradio connection failure | Developed a Next.js research dashboard |
-| Tailwind build error | Updated Node.js and dependencies |
-| GitHub permission error | Corrected repository authentication |
-| Missing Vercel research data | Corrected Git exclusions and file-tracing configuration |
-
-## Phase 10 — Final research findings
-
-### Step 25: Summarize the contributions
-
-The main contributions of this project are:
-- Developed a multimodal human intervention forecasting pipeline.
-- Combined computer vision, kinematics and contact information.
-- Implemented and evaluated ten deep learning models.
-- Developed an observational predictive world model.
-- Conducted ablation experiments and held-out testing.
-- Demonstrated approximately 0.9 seconds of average early-warning lead time for detected M6 events.
-- Developed and deployed an interactive research visualization platform.
-
-### Step 26: Explain the limitations
-
-The research has several limitations that our teammates should understand.
-
-| Limitation | Future improvement |
-| --- | --- |
-| Single robotic task | Evaluate multiple manipulation tasks |
-| Only ten episodes | Increase dataset size |
-| Two held-out test episodes | Expand independent testing |
-| High M6 false-positive rate | Improve warning reliability |
-| Single training seed | Repeat experiments across multiple seeds |
-| Offline prediction replay | Implement and validate live inference |
-| Observational world model | Investigate action-conditioned prediction |
-| No cross-robot evaluation | Evaluate Mulligan and other datasets |
-
-## Project resources
-
-| Resource | Link |
-| --- | --- |
-| Live dashboard | [Vercel](https://cse553.vercel.app/) |
-| Source code | [GitHub](https://github.com/saherasoftware/contact-aware-world-model) |
-| Research notebook | [Google Colab](https://colab.research.google.com/drive/1LgKrP_2nId6q-Dt6L7HBOMCJiE_O0CRW) |
-| Dataset | [Hugging Face](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026) |
 
